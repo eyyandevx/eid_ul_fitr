@@ -1,0 +1,83 @@
+body {
+  margin: 0;
+  height: 100vh;
+  overflow: hidden;
+  background: radial-gradient(circle, #0f2027, #203a43, #2c5364);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-family: sans-serif;
+}
+
+/* Moon */
+.moon {
+  position: absolute;
+  top: 50px;
+  right: 80px;
+  width: 100px;
+  height: 100px;
+  background: #fdf6c3;
+  border-radius: 50%;
+  box-shadow: 0 0 40px #fff;
+}
+
+/* Stars */
+.stars::after {
+  content: "";
+  position: absolute;
+  width: 2px;
+  height: 2px;
+  background: white;
+  box-shadow:
+    100px 200px white,
+    200px 100px white,
+    300px 300px white,
+    400px 150px white,
+    500px 250px white;
+  animation: twinkle 2s infinite alternate;
+}
+
+@keyframes twinkle {
+  from {opacity: 0.3;}
+  to {opacity: 1;}
+}
+
+.card-box {
+  padding: 30px;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(10px);
+}
+
+.eid-text {
+  font-size: 2rem;
+  animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+  from {text-shadow: 0 0 10px #fff;}
+  to {text-shadow: 0 0 20px #00c9ff;}
+}
+
+.dua {
+  margin-top: 15px;
+  direction: rtl;
+}
+
+/* Signature */
+.signature {
+  margin-top: 20px;
+  opacity: 0.9;
+}
+
+.arabic-name {
+  font-size: 1.4rem;
+  direction: rtl;
+  font-weight: bold;
+}
+
+.btn-custom {
+  background: #00c9ff;
+  border: none;
+}
